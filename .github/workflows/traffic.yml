@@ -2,7 +2,7 @@ name: Traffic Monitor
 
 on:
   schedule:
-    - cron: '15 17 * * *'
+    - cron: '46 5 * * *'
       timezone: 'Asia/Seoul'
   workflow_dispatch:
 
