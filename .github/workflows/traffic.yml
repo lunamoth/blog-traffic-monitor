@@ -2,9 +2,8 @@ name: Traffic Monitor
 
 on:
   schedule:
-    - cron: '46 5 * * *'
-      timezone: 'Asia/Seoul'
-  workflow_dispatch:
+    - cron: '17 8 * * *'
+    workflow_dispatch:
 
 permissions:
   contents: write
